@@ -5,6 +5,17 @@ This repository contains a small data analysis project exploring **happiness and
 - **A one‑page infographic**: `final_infographic.png`
 - **A full analysis report (with R code + outputs)**: `final_analysis_report.pdf`
 
+## Statistical principles demonstrated (for employers)
+
+- **Data cleaning & basic preprocessing**: handling missing values (NA removal)
+- **Descriptive statistics**: mean, median, quartiles, standard deviation
+- **Distributions**: frequency distributions (categorical) and histograms (quantitative)
+- **Conditional distributions**: comparing distributions across groups (e.g., by gender)
+- **Contingency tables & proportions**: cross‑tabulations with row percentages
+- **Relationship/association analysis**: Pearson correlation between two quantitative variables
+- **Sampling distributions & simulation**: resampling to study sample means and the **standard error**
+- **Statistical communication**: translating tables/plots into narrative conclusions
+
 ## Infographic (quick view)
 
 ![Insights into Student Well‑Being infographic](final_infographic.png)
@@ -86,4 +97,3 @@ README.md
 
 - **Team members** (per the report): Edward Lee, Danny Han, Luke Peters
 - **Artwork credit** (per the report): Allison Horst
-
